@@ -122,14 +122,15 @@ footer{padding:28px 64px;font-size:14px;color:var(--muted);display:flex;justify-
   <a href="#anuncios"><span class="n">07</span>Anúncios e medidas</a>
   <a href="#estoque"><span class="n">08</span>Estoque</a>
   <a href="#pedidos"><span class="n">09</span>Pedidos</a>
-  <a href="#notas"><span class="n">10</span>Notas fiscais</a>
+  <a href="#notas"><span class="n">10</span>Nota de cada loja</a>
+  <a href="#despachar"><span class="n">11</span>Despachar o pedido</a>
   <h4>Painéis das lojas</h4>
-  <a href="#tiktok"><span class="n">11</span>TikTok Shop</a>
-  <a href="#shopee"><span class="n">12</span>Shopee</a>
-  <a href="#nuvemshop"><span class="n">13</span>Nuvemshop</a>
+  <a href="#tiktok"><span class="n">12</span>TikTok Shop</a>
+  <a href="#shopee"><span class="n">13</span>Shopee</a>
+  <a href="#nuvemshop"><span class="n">14</span>Nuvemshop</a>
   <h4>Ajuda</h4>
-  <a href="#problemas"><span class="n">14</span>Problemas comuns</a>
-  <a href="#contato"><span class="n">15</span>Fale com a Kairós</a>
+  <a href="#problemas"><span class="n">15</span>Problemas comuns</a>
+  <a href="#contato"><span class="n">16</span>Fale com a Kairós</a>
  </div>
 </nav>
 
@@ -167,7 +168,7 @@ footer{padding:28px 64px;font-size:14px;color:var(--muted);display:flex;justify-
  <p class="eyebrow">02 · Rotina da loja</p>
  <h2>O que fazer e quando</h2>
  <div class="grid3">
-  <div class="col"><h3>Todo dia</h3><ul><li>Ver os pedidos novos no Olist e despachar no prazo</li><li>Conferir a aba “Para enviar” na TikTok e “A Enviar” na Shopee</li><li>Responder as mensagens dos clientes nas lojas</li></ul></div>
+  <div class="col"><h3>Todo dia</h3><ul><li>Ver os pedidos aprovados no Olist, emitir as notas e despachar no prazo (módulos 10 e 11)</li><li>Conferir a aba “Para enviar” na TikTok e “A Enviar” na Shopee</li><li>Responder as mensagens dos clientes nas lojas</li></ul></div>
   <div class="col"><h3>Quando chegar mercadoria</h3><ul><li>Lançar a entrada de estoque no Olist, na variação certa</li><li>Cadastrar as peças novas com foto em cada variação</li><li>Enviar as peças novas para as três lojas</li></ul></div>
   <div class="col"><h3>Toda semana</h3><ul><li>Olhar “rejeitados” e “necessitam atenção” nos anúncios do Olist</li><li>Ver “Precisa de atenção” na TikTok e “Violação” na Shopee</li><li>Conferir o que está esgotado</li></ul></div>
  </div>
@@ -299,24 +300,68 @@ footer{padding:28px 64px;font-size:14px;color:var(--muted);display:flex;justify-
 </section>
 
 <section class="mod" id="notas">
- <p class="eyebrow">10 · Olist</p>
- <h2>Emitir nota fiscal</h2>
+ <p class="eyebrow">10 · Olist · obrigatório para despachar</p>
+ <h2>Emitir a nota de cada loja</h2>
+ <p>Toda venda leva nota fiscal (NF-e), seja da Shopee, do TikTok ou do site. E a nota não é só papel: <b>Shopee, TikTok e Nuvem Envio só liberam a etiqueta de envio depois de receber os dados da nota</b>. Sem nota, o pedido não sai.</p>
  <div class="gifrow">
   <figure class="gifbox" style="margin:0"><img src="gifs/olist_notas.gif" alt="GIF das notas fiscais no Olist: configurar o certificado, alterar ambiente, formulário da nota, pendentes e imprimir DANFE" loading="lazy"></figure>
-  <div><ol class="steps">
-   <li><span><b>Uma vez só:</b> Vendas › Notas Fiscais › <b>configurar</b> e carregue o <b>Certificado Digital A1</b> (.pfx ou .p12)</span></li>
+  <div><h3 style="margin-top:0">Uma vez só (configuração)</h3><ol class="steps">
+   <li><span>Vendas › Notas Fiscais › <b>configurar</b> e carregue o <b>Certificado Digital A1</b> (.pfx ou .p12)</span></li>
    <li><span>Em <b>alterar ambiente</b>, saia do ambiente de testes para emitir notas válidas</span></li>
-   <li><span>No dia a dia: Pedidos de Venda › abra o pedido › <b>gerar nota fiscal</b></span></li>
-   <li><span>Confira natureza da operação, finalidade e regime. Venda na Shopee ou TikTok: <b>intermediador</b> é a loja</span></li>
-   <li><span>Em <b>pendentes</b>, autorize a nota. Depois, <b>imprimir DANFEs</b> e mande junto com o pacote</span></li>
+   <li><span>Em <b>Integrações</b>, abra cada loja (TikTok Shop, Shopee, Nuvemshop) › aba <b>Pedidos</b> › <b>Dados Fiscais</b> › <b>Envio de dados da NF-e</b> = <b>Automático ao autorizar nota fiscal</b></span></li>
+   <li><span>Confirme com o contador a <b>natureza de operação</b> de venda de cada integração</span></li>
   </ol>
-  <p class="tip"><b>Hoje a loja está no ambiente de testes e sem certificado.</b> As notas só valem depois do certificado e da troca de ambiente. Na dúvida sobre natureza da operação ou impostos, confirme com o contador.</p></div>
+  <p class="tip"><b>Hoje a loja está no ambiente de testes e sem certificado.</b> Enquanto isso não mudar, nenhuma nota vale e nenhum pedido pode ser despachado. É o primeiro passo antes da primeira venda.</p></div>
  </div>
+ <h3 style="margin-top:28px">Todo pedido (igual para as três lojas)</h3>
+ <ol class="steps">
+  <li><span>Vendas › <b>Pedidos de Venda</b> › abra o pedido (ou marque vários) › <b>gerar nota fiscal</b> (em lote: <b>Gerar notas fiscais em lote</b>)</span></li>
+  <li><span>Vendas › <b>Notas Fiscais</b> › aba <b>pendentes</b> › <b>emitir</b> a nota. A situação deve virar <b>Autorizada</b></span></li>
+  <li><span>Ao autorizar, o Olist manda a chave e o XML da nota para a loja de onde veio o pedido. Você não precisa subir nada no painel da Shopee nem do TikTok</span></li>
+  <li><span>Imprima a <b>DANFE</b> (menu ⋯ da nota › <b>Imprimir DANFE</b>) e coloque dentro do pacote</span></li>
+ </ol>
+ <h3 style="margin-top:28px">O que muda em cada loja</h3>
+ <table>
+  <thead><tr><th>Loja</th><th>Na nota</th><th>Por que importa</th></tr></thead>
+  <tbody>
+  <tr><td><b>TikTok Shop</b></td><td>O Olist preenche o <b>intermediador “TikTok”</b> (CNPJ da TikTok Shop), configurado na integração. Pedidos de <b>amostra</b> e <b>Live Giveaway</b> podem usar outra natureza de operação.</td><td>A etiqueta do TikTok só aparece depois que os dados da nota chegam lá.</td></tr>
+  <tr><td><b>Shopee</b></td><td>Intermediador <b>Shopee</b> (CNPJ da Shopee), configurado na integração. A Shopee só aceita a nota quando o pedido está <b>“A Enviar”</b> (pronto para envio).</td><td>A Shopee exige a nota para liberar a etiqueta de envio.</td></tr>
+  <tr><td><b>Nuvemshop (site)</b></td><td>Venda direta da loja: <b>sem intermediador</b>. Natureza de operação de venda normal.</td><td>O Nuvem Envio usa a chave da nota para gerar a etiqueta. Sem ela, dá erro.</td></tr>
+  </tbody>
+ </table>
+ <p class="tip"><b>A nota foi autorizada e a etiqueta não liberou?</b> Os dados não chegaram na loja. Vendas › Notas Fiscais › selecione a nota › <b>mais ações</b> › <b>enviar dados da NFe para e-commerce</b>. Na dúvida sobre impostos ou natureza da operação, confirme com o contador.</p>
+ <a class="top" href="#inicio">↑ Voltar ao topo</a>
+</section>
+
+<section class="mod" id="despachar">
+ <p class="eyebrow">11 · Olist e painéis · todo dia</p>
+ <h2>Despachar o pedido</h2>
+ <p>Despachar é levar o pedido de “aprovado” até “enviado”: separar a peça, emitir a nota, imprimir a etiqueta e entregar para a transportadora. Faça <b>pelo Olist</b>, porque ele baixa o estoque e avisa as três lojas.</p>
+ <div class="grid3">
+  <div class="card"><p class="k">1 · Separar</p><h3>Pegue as peças</h3><p>Vendas › Pedidos de Venda › filtre a situação <b>aprovado</b>. Confira produto, cor e tamanho de cada pedido e separe as peças.</p></div>
+  <div class="card"><p class="k">2 · Faturar</p><h3>Emita a nota</h3><p>Gere e autorize a nota (módulo 10). O pedido passa para <b>faturado</b> e a loja recebe os dados da nota sozinha.</p></div>
+  <div class="card"><p class="k">3 · Etiquetar</p><h3>Imprima a etiqueta</h3><p>No pedido: menu ⋯ › <b>enviar para expedição</b>. Depois, menu ⋯ › <b>Imprimir etiqueta</b> (vários: mais ações › <b>Imprimir etiquetas de envio</b>).</p></div>
+ </div>
+ <div class="grid3" style="margin-top:18px">
+  <div class="card"><p class="k">4 · Embalar</p><h3>Pacote fechado</h3><p>Peça + DANFE dentro do pacote. Etiqueta colada por fora, sem dobrar o código de barras.</p></div>
+  <div class="card"><p class="k">5 · Entregar</p><h3>Coleta ou ponto</h3><p>Entregue no ponto de postagem ou espere a coleta, conforme a loja (tabela abaixo). Respeite o <b>prazo de envio</b> que aparece no pedido.</p></div>
+  <div class="card"><p class="k">6 · Conferir</p><h3>Status enviado</h3><p>O rastreio vai para a loja automaticamente. No dia seguinte, confira se o pedido aparece como <b>enviado</b> no Olist e no painel da loja.</p></div>
+ </div>
+ <h3 style="margin-top:28px">Etiqueta e envio de cada loja</h3>
+ <table>
+  <thead><tr><th>Loja</th><th>Etiqueta</th><th>Como a peça sai</th><th>Onde conferir</th></tr></thead>
+  <tbody>
+  <tr><td><b>TikTok Shop</b></td><td>Pelo Olist, depois da nota autorizada. Também aparece na TikTok em Pedidos › Gerenciar pedidos › <b>Para enviar</b> › <b>Etiquetas de envio</b>.</td><td>Logística da TikTok, no modelo da integração: <b>Pick up</b> (coletam no endereço) ou <b>Drop off</b> (você leva no ponto).</td><td>Aba <b>Para enviar</b> deve ficar vazia no fim do dia. A loja está em avaliação: atraso trava os limites.</td></tr>
+  <tr><td><b>Shopee</b></td><td>Pelo Olist, depois da nota autorizada. Também aparece na Shopee em Meus Pedidos › <b>A Enviar</b> › <b>Imprimir etiqueta</b>.</td><td>Na agência ou ponto parceiro indicado na etiqueta, ou na coleta, se estiver ativa.</td><td>Aba <b>A Enviar</b>. Atraso no envio gera pontos de penalidade na Shopee.</td></tr>
+  <tr><td><b>Nuvemshop (site)</b></td><td><b>Nuvem Envio</b>: com a nota já na Nuvemshop, gere em Vendas › abra o pedido › etiqueta. Pelo Olist só nos planos Escala ou Next, e a carteira do Nuvem Envio precisa de saldo.</td><td>Na agência ou ponto da transportadora escolhida pelo cliente no checkout.</td><td>No pedido da Nuvemshop: <b>Embalado</b> › <b>Enviado</b>, com o código de rastreio.</td></tr>
+  </tbody>
+ </table>
+ <div class="tip"><b>Nunca despache pelo painel da loja e pelo Olist ao mesmo tempo.</b> Se você marcar o pedido como enviado direto na Shopee ou no TikTok, o Olist não consegue mais concluir a expedição e a nota fica sem pedido. Faça tudo pelo Olist e use os painéis só para conferir.</div>
  <a class="top" href="#inicio">↑ Voltar ao topo</a>
 </section>
 
 <section class="mod" id="tiktok">
- <p class="eyebrow">11 · Painel · TikTok Shop</p>
+ <p class="eyebrow">12 · Painel · TikTok Shop</p>
  <h2>Central do Vendedor da TikTok</h2>
  <div class="gifrow">
   <figure class="gifbox" style="margin:0"><img src="gifs/tiktok_painel.gif" alt="GIF da Central do Vendedor da TikTok: gerenciar produtos, precisa de atenção e gerenciar pedidos" loading="lazy"></figure>
@@ -332,7 +377,7 @@ footer{padding:28px 64px;font-size:14px;color:var(--muted);display:flex;justify-
 </section>
 
 <section class="mod" id="shopee">
- <p class="eyebrow">12 · Painel · Shopee</p>
+ <p class="eyebrow">13 · Painel · Shopee</p>
  <h2>Central do Vendedor da Shopee</h2>
  <div class="gifrow">
   <figure class="gifbox" style="margin:0"><img src="gifs/shopee_painel.gif" alt="GIF da Central do Vendedor da Shopee: produtos, diagnóstico, violação e meus pedidos" loading="lazy"></figure>
@@ -348,7 +393,7 @@ footer{padding:28px 64px;font-size:14px;color:var(--muted);display:flex;justify-
 </section>
 
 <section class="mod" id="nuvemshop">
- <p class="eyebrow">13 · Painel · Nuvemshop</p>
+ <p class="eyebrow">14 · Painel · Nuvemshop</p>
  <h2>Painel da loja virtual</h2>
  <div class="gifrow">
   <figure class="gifbox" style="margin:0"><img src="gifs/nuvemshop_painel.gif" alt="GIF do painel da Nuvemshop: início, vendas, produtos e loja online" loading="lazy"></figure>
@@ -364,7 +409,7 @@ footer{padding:28px 64px;font-size:14px;color:var(--muted);display:flex;justify-
 </section>
 
 <section class="mod" id="problemas">
- <p class="eyebrow">14 · Quando algo dá errado</p>
+ <p class="eyebrow">15 · Quando algo dá errado</p>
  <h2>Problemas comuns e como resolver</h2>
  <table>
   <thead><tr><th>O que aparece</th><th>Por que acontece</th><th>Como resolver</th></tr></thead>
@@ -378,13 +423,17 @@ footer{padding:28px 64px;font-size:14px;color:var(--muted);display:flex;justify-
   <tr><td>Produto importado da Nuvemshop sem fotos e sem variações</td><td>Variações sem SKU na Nuvemshop</td><td>Preencha o SKU de cada variação e importe de novo (veja o módulo 05)</td></tr>
   <tr><td>Preços do produto principal zerados ou nomes antigos de volta no Olist</td><td>Importação da Nuvemshop atualizou produtos que já existiam</td><td>Não importe de novo e fale com a Kairós</td></tr>
   <tr><td>Loja não mostra opções de frete</td><td>Peso ou medidas zerados</td><td>Preencha 0,200 kg e 20 × 25 × 2 cm em todas as variações</td></tr>
+  <tr><td>Nota não autoriza / “ambiente de homologação”</td><td>Certificado A1 não carregado ou Olist ainda em ambiente de testes</td><td>Vendas › Notas Fiscais › configurar: carregue o certificado e altere o ambiente (módulo 10)</td></tr>
+  <tr><td>Etiqueta da Shopee ou do TikTok não libera</td><td>A nota não foi emitida ou os dados dela não chegaram na loja</td><td>Notas Fiscais › selecione a nota › mais ações › <b>enviar dados da NFe para e-commerce</b></td></tr>
+  <tr><td>“Erro ao concluir agrupamento” no TikTok</td><td>Mesmo motivo acima, ou o pedido já foi despachado direto no painel da TikTok</td><td>Envie os dados da nota. Se já estiver como enviado na TikTok, não dá para concluir pelo Olist: fale com a Kairós</td></tr>
+  <tr><td>Etiqueta do Nuvem Envio com erro de documento fiscal</td><td>A Nuvemshop não recebeu a chave da nota</td><td>Envie os dados da nota para o e-commerce e gere a etiqueta de novo. Confira o saldo da carteira do Nuvem Envio</td></tr>
   </tbody>
  </table>
  <a class="top" href="#inicio">↑ Voltar ao topo</a>
 </section>
 
 <section class="mod dark" id="contato">
- <p class="eyebrow">15 · Ficou alguma dúvida?</p>
+ <p class="eyebrow">16 · Ficou alguma dúvida?</p>
  <h2>Nós cuidamos junto com você</h2>
  <div class="contact">
   <a class="card" href="https://wa.me/5511948648739" target="_blank" rel="noopener"><p class="k">WhatsApp</p><h3>(11) 94864-8739</h3><p>Dúvidas sobre o Olist e as lojas</p></a>
