@@ -311,7 +311,7 @@ footer{padding:28px 64px;font-size:14px;color:var(--muted);display:flex;justify-
    <li><span>Em <b>Integrações</b>, abra cada loja (TikTok Shop, Shopee, Nuvemshop) › aba <b>Pedidos</b> › <b>Dados Fiscais</b> › <b>Envio de dados da NF-e</b> = <b>Automático ao autorizar nota fiscal</b></span></li>
    <li><span>Confirme com o contador a <b>natureza de operação</b> de venda de cada integração</span></li>
   </ol>
-  <p class="tip"><b>Hoje a loja está no ambiente de testes e sem certificado.</b> Enquanto isso não mudar, nenhuma nota vale e nenhum pedido pode ser despachado. É o primeiro passo antes da primeira venda.</p></div>
+  <p class="tip"><b>Já configurado na loja:</b> certificado A1, ambiente de produção, envio automático da nota e a natureza “(NF-e) Venda de mercadorias de terceiros para consumidor final” nas três integrações. Falta só cadastrar o intermediador de TikTok e Shopee (veja a tabela abaixo).</p></div>
  </div>
  <h3 style="margin-top:28px">Todo pedido (igual para as três lojas)</h3>
  <ol class="steps">
@@ -324,8 +324,8 @@ footer{padding:28px 64px;font-size:14px;color:var(--muted);display:flex;justify-
  <table>
   <thead><tr><th>Loja</th><th>Na nota</th><th>Por que importa</th></tr></thead>
   <tbody>
-  <tr><td><b>TikTok Shop</b></td><td>O Olist preenche o <b>intermediador “TikTok”</b> (CNPJ da TikTok Shop), configurado na integração. Pedidos de <b>amostra</b> e <b>Live Giveaway</b> podem usar outra natureza de operação.</td><td>A etiqueta do TikTok só aparece depois que os dados da nota chegam lá.</td></tr>
-  <tr><td><b>Shopee</b></td><td>Intermediador <b>Shopee</b> (CNPJ da Shopee), configurado na integração. A Shopee só aceita a nota quando o pedido está <b>“A Enviar”</b> (pronto para envio).</td><td>A Shopee exige a nota para liberar a etiqueta de envio.</td></tr>
+  <tr><td><b>TikTok Shop</b></td><td>A nota precisa do <b>intermediador “TikTok”</b> (CNPJ da TikTok Shop), cadastrado na integração › Pedidos › Intermediador. Pedidos de <b>amostra</b> e <b>Live Giveaway</b> podem usar outra natureza de operação.</td><td>A etiqueta do TikTok só aparece depois que os dados da nota chegam lá.</td></tr>
+  <tr><td><b>Shopee</b></td><td>A nota precisa do intermediador <b>Shopee</b> (CNPJ da Shopee), cadastrado na integração › Pedidos › Intermediador. A Shopee só aceita a nota quando o pedido está <b>“A Enviar”</b> (pronto para envio).</td><td>A Shopee exige a nota para liberar a etiqueta de envio.</td></tr>
   <tr><td><b>Nuvemshop (site)</b></td><td>Venda direta da loja: <b>sem intermediador</b>. Natureza de operação de venda normal.</td><td>O Nuvem Envio usa a chave da nota para gerar a etiqueta. Sem ela, dá erro.</td></tr>
   </tbody>
  </table>
@@ -423,7 +423,7 @@ footer{padding:28px 64px;font-size:14px;color:var(--muted);display:flex;justify-
   <tr><td>Produto importado da Nuvemshop sem fotos e sem variações</td><td>Variações sem SKU na Nuvemshop</td><td>Preencha o SKU de cada variação e importe de novo (veja o módulo 05)</td></tr>
   <tr><td>Preços do produto principal zerados ou nomes antigos de volta no Olist</td><td>Importação da Nuvemshop atualizou produtos que já existiam</td><td>Não importe de novo e fale com a Kairós</td></tr>
   <tr><td>Loja não mostra opções de frete</td><td>Peso ou medidas zerados</td><td>Preencha 0,200 kg e 20 × 25 × 2 cm em todas as variações</td></tr>
-  <tr><td>Nota não autoriza / “ambiente de homologação”</td><td>Certificado A1 não carregado ou Olist ainda em ambiente de testes</td><td>Vendas › Notas Fiscais › configurar: carregue o certificado e altere o ambiente (módulo 10)</td></tr>
+  <tr><td>Nota não autoriza / erro de comunicação</td><td>Instabilidade na SEFAZ (o Olist mostra um aviso no topo) ou certificado A1 vencido</td><td>Espere a SEFAZ normalizar e tente de novo. Se persistir, confira o certificado em Notas Fiscais › configurar (módulo 10)</td></tr>
   <tr><td>Etiqueta da Shopee ou do TikTok não libera</td><td>A nota não foi emitida ou os dados dela não chegaram na loja</td><td>Notas Fiscais › selecione a nota › mais ações › <b>enviar dados da NFe para e-commerce</b></td></tr>
   <tr><td>“Erro ao concluir agrupamento” no TikTok</td><td>Mesmo motivo acima, ou o pedido já foi despachado direto no painel da TikTok</td><td>Envie os dados da nota. Se já estiver como enviado na TikTok, não dá para concluir pelo Olist: fale com a Kairós</td></tr>
   <tr><td>Etiqueta do Nuvem Envio com erro de documento fiscal</td><td>A Nuvemshop não recebeu a chave da nota</td><td>Envie os dados da nota para o e-commerce e gere a etiqueta de novo. Confira o saldo da carteira do Nuvem Envio</td></tr>
