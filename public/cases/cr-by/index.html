@@ -193,6 +193,10 @@ html{scroll-padding-top:var(--k-head,120px)}
 .kc-steps li::before{content:counter(s,decimal-leading-zero);font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.2em;color:#E6BA05}
 .kc-steps h3{margin:0;font-family:'Fraunces',serif;font-size:24px;line-height:1.15}
 .kc-steps p{margin:0;color:#EEDDEB;line-height:1.6;font-size:16px}
+.kc-pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,480px),1fr));gap:28px}
+.kc-pair figure{margin:0;display:flex;flex-direction:column;gap:14px}
+.kc-pair figcaption{font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.2em;color:#EEDDEB}
+.kc-pair figcaption.on{color:#E6BA05}
 .kc-fronts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:24px}
 .kc-front{padding:30px 30px 34px;display:flex;flex-direction:column;gap:14px}
 .kc-front .kc-mono{font-size:12px}
@@ -264,14 +268,10 @@ html{scroll-padding-top:var(--k-head,120px)}
 
  <section class="kc-sec" aria-labelledby="antes" style="padding-top:24px">
   <span class="kc-mono">02 / ANTES E DEPOIS</span>
-  <h2 class="kc-h2" id="antes">Arraste para comparar.</h2>
-  <div class="kc-ba k-reveal" id="kc-ba">
-   <img src="/cases/crby-antes-desktop.jpg" alt="Loja CR.BY antes do relayout" width="800" height="425">
-   <div class="kc-after"><img src="/cases/crby-desktop.jpg" alt="Loja CR.BY depois do relayout" width="800" height="425"></div>
-   <span class="kc-lbl l">ANTES</span><span class="kc-lbl r">DEPOIS</span>
-   <div class="kc-line"></div>
-   <input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois">
-   <div class="kc-knob" aria-hidden="true">⇆</div>
+  <h2 class="kc-h2" id="antes">A loja antes e depois do relayout.</h2>
+  <div class="kc-pair">
+   <figure class="k-reveal"><div class="k-browser"><div class="k-browser-bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="/cases/crby-antes-desktop.jpg" alt="Loja CR.BY antes do relayout" width="800" height="425"></div><figcaption>ANTES</figcaption></figure>
+   <figure class="k-reveal"><div class="k-browser"><div class="k-browser-bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="/cases/crby-desktop.jpg" alt="Loja CR.BY depois do relayout" width="800" height="425"></div><figcaption class="on">DEPOIS</figcaption></figure>
   </div>
  </section>
 
@@ -390,7 +390,7 @@ html{scroll-padding-top:var(--k-head,120px)}
   var btn=document.querySelector('.k-burger'),nav=document.getElementById('k-nav');
   if(btn&&nav){btn.addEventListener('click',function(){var o=nav.classList.toggle('open');btn.setAttribute('aria-expanded',o?'true':'false');});}
   var h=document.getElementById('k-header');if(h){var f=function(){document.documentElement.style.setProperty('--k-head',h.offsetHeight+'px');};addEventListener('resize',f);f();}
-  var ba=document.getElementById('kc-ba');if(ba){var r=ba.querySelector('input');var u=function(){ba.style.setProperty('--p',r.value+'%');};r.addEventListener('input',u);u();}
+
 })();
 </script>
 </body>
