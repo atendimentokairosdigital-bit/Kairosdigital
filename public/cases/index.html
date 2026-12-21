@@ -193,6 +193,14 @@ html{scroll-padding-top:var(--k-head,120px)}
 .kc-steps li::before{content:counter(s,decimal-leading-zero);font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.2em;color:#E6BA05}
 .kc-steps h3{margin:0;font-family:'Fraunces',serif;font-size:24px;line-height:1.15}
 .kc-steps p{margin:0;color:#EEDDEB;line-height:1.6;font-size:16px}
+.kc-fronts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:24px}
+.kc-front{padding:30px 30px 34px;display:flex;flex-direction:column;gap:14px}
+.kc-front .kc-mono{font-size:12px}
+.kc-front h3{margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:28px;line-height:1.12}
+.kc-front ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px}
+.kc-front li{position:relative;padding-left:22px;font-size:16px;line-height:1.6;color:#EEDDEB}
+.kc-front li::before{content:"";position:absolute;left:0;top:.62em;width:10px;height:3px;background:#E6BA05;transform:skewX(-30deg)}
+.kc-front li b{color:#F2E6DC;font-weight:700}
 .kc-phones{display:flex;flex-wrap:wrap;justify-content:center;gap:40px}
 .kc-phones figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:14px;width:min(260px,42vw)}
 .kc-phones .k-phone{position:static;width:100%;max-width:none;transform:none}
@@ -200,7 +208,7 @@ html{scroll-padding-top:var(--k-head,120px)}
 .kc-social{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;align-items:center;padding:32px}
 .kc-next{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;padding:28px 32px;text-decoration:none;color:#F2E6DC}
 .kc-sec{position:relative;padding:88px 0;display:flex;flex-direction:column;gap:32px}
-@media (max-width:700px){.kc-phones{gap:16px;flex-wrap:nowrap}.kc-phones figure{width:calc(50% - 8px)}.kc-wrap{padding:0 20px}.kc-sec{padding:56px 0}.kc-social,.kc-next{padding:22px}}
+@media (max-width:700px){.kc-front{padding:22px 20px 26px}.kc-phones{gap:16px;flex-wrap:nowrap}.kc-phones figure{width:calc(50% - 8px)}.kc-wrap{padding:0 20px}.kc-sec{padding:56px 0}.kc-social,.kc-next{padding:22px}}
 </style>
 </head>
 <body>

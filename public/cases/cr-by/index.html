@@ -193,6 +193,14 @@ html{scroll-padding-top:var(--k-head,120px)}
 .kc-steps li::before{content:counter(s,decimal-leading-zero);font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.2em;color:#E6BA05}
 .kc-steps h3{margin:0;font-family:'Fraunces',serif;font-size:24px;line-height:1.15}
 .kc-steps p{margin:0;color:#EEDDEB;line-height:1.6;font-size:16px}
+.kc-fronts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:24px}
+.kc-front{padding:30px 30px 34px;display:flex;flex-direction:column;gap:14px}
+.kc-front .kc-mono{font-size:12px}
+.kc-front h3{margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:28px;line-height:1.12}
+.kc-front ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px}
+.kc-front li{position:relative;padding-left:22px;font-size:16px;line-height:1.6;color:#EEDDEB}
+.kc-front li::before{content:"";position:absolute;left:0;top:.62em;width:10px;height:3px;background:#E6BA05;transform:skewX(-30deg)}
+.kc-front li b{color:#F2E6DC;font-weight:700}
 .kc-phones{display:flex;flex-wrap:wrap;justify-content:center;gap:40px}
 .kc-phones figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:14px;width:min(260px,42vw)}
 .kc-phones .k-phone{position:static;width:100%;max-width:none;transform:none}
@@ -200,7 +208,7 @@ html{scroll-padding-top:var(--k-head,120px)}
 .kc-social{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;align-items:center;padding:32px}
 .kc-next{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;padding:28px 32px;text-decoration:none;color:#F2E6DC}
 .kc-sec{position:relative;padding:88px 0;display:flex;flex-direction:column;gap:32px}
-@media (max-width:700px){.kc-phones{gap:16px;flex-wrap:nowrap}.kc-phones figure{width:calc(50% - 8px)}.kc-wrap{padding:0 20px}.kc-sec{padding:56px 0}.kc-social,.kc-next{padding:22px}}
+@media (max-width:700px){.kc-front{padding:22px 20px 26px}.kc-phones{gap:16px;flex-wrap:nowrap}.kc-phones figure{width:calc(50% - 8px)}.kc-wrap{padding:0 20px}.kc-sec{padding:56px 0}.kc-social,.kc-next{padding:22px}}
 </style>
 </head>
 <body>
@@ -269,13 +277,52 @@ html{scroll-padding-top:var(--k-head,120px)}
 
  <section class="kc-sec" aria-labelledby="feito" style="padding-top:24px">
   <span class="kc-mono">03 / O QUE FOI FEITO</span>
-  <h2 class="kc-h2" id="feito">Da vitrine ao estoque.</h2>
-  <ol class="kc-steps">
-   <li class="k-glass-d"><h3>Relayout na Nuvemshop</h3><p>Nova vitrine no tema Ipanema, com destaque para as coleções e a identidade da logo nova.</p></li>
-   <li class="k-glass-d"><h3>Navegação reorganizada</h3><p>O menu passou de seis categorias soltas para três caminhos claros: Lançamentos, Casual e Alfaiataria, e Fitness.</p></li>
-   <li class="k-glass-d"><h3>Integração pela Olist</h3><p>Produtos anunciados na TikTok Shop e na Shopee a partir do ERP, sem cadastrar tudo de novo em cada canal.</p></li>
-   <li class="k-glass-d"><h3>Redes sociais</h3><p>Estratégia de conteúdo orgânico no Instagram e no TikTok, com roteiros simples para a marca gravar sozinha.</p></li>
-  </ol>
+  <h2 class="kc-h2" id="feito">Da vitrine à nota fiscal.</h2>
+  <p class="kc-lead">O projeto foi dividido em quatro frentes: a loja, a operação por trás dela, a equipe que cuida do dia a dia e o conteúdo que traz o cliente.</p>
+  <div class="kc-fronts">
+   <article class="kc-front k-glass-d">
+    <span class="kc-mono">FRENTE 1 · A LOJA</span>
+    <h3>Relayout na Nuvemshop</h3>
+    <ul>
+     <li><b>Tema Ipanema</b> configurado com a identidade da logo nova e fotos que vendem a marca, não o preço.</li>
+     <li><b>Vitrine nova</b> com banners por coleção e chamadas diretas, como “Ver moda fitness”.</li>
+     <li><b>Menu reorganizado:</b> o menu tinha seis entradas, a maioria por tipo de peça (Conjuntos, Macacão e Macaquito, Calça e Short, Blusa/Camiseta, Casaco). Passou a ter três caminhos claros: Lançamentos, Casual e Alfaiataria, e Fitness.</li>
+     <li><b>Barra de confiança</b> abaixo do banner, com envio, pagamento, compra segura e atendimento pelo WhatsApp, e cupom de primeira compra no topo.</li>
+     <li><b>Versão para celular</b> conferida junto com a do computador.</li>
+    </ul>
+   </article>
+   <article class="kc-front k-glass-d">
+    <span class="kc-mono">FRENTE 2 · A OPERAÇÃO</span>
+    <h3>Olist no centro de tudo</h3>
+    <ul>
+     <li><b>Três canais, um sistema:</b> a Olist conecta a loja Nuvemshop, a TikTok Shop e a Shopee. Produto, preço e estoque são cuidados em um lugar só.</li>
+     <li><b>Cadastro padronizado:</b> variações de tamanho e cor, um código (SKU) único por variação, foto em cada uma, peso e embalagem padrão para o frete sair certo.</li>
+     <li><b>Anúncios nos marketplaces:</b> produtos enviados da Olist para a TikTok Shop e a Shopee, com as variações relacionadas e tabela de medidas em todo anúncio da TikTok.</li>
+     <li><b>Estoque único:</b> uma entrada de mercadoria na Olist atualiza as três lojas, sem vender o que não tem.</li>
+     <li><b>Pedidos e notas:</b> os pedidos dos três canais chegam na Olist. A nota fiscal foi configurada com certificado digital e envio automático para cada loja, o que libera a etiqueta de envio.</li>
+    </ul>
+   </article>
+   <article class="kc-front k-glass-d">
+    <span class="kc-mono">FRENTE 3 · A EQUIPE</span>
+    <h3>Treinamento passo a passo</h3>
+    <ul>
+     <li><b>Guia da loja</b> com as telas reais da operação, para consultar sempre que precisar.</li>
+     <li><b>Rotina organizada:</b> o que fazer todo dia (pedidos, notas, envio, mensagens), quando chega mercadoria e toda semana (anúncios recusados e esgotados).</li>
+     <li><b>Do cadastro ao despacho:</b> como cadastrar, anunciar, lançar estoque, emitir a nota e despachar em cada canal.</li>
+     <li><b>Problemas comuns</b> e como resolver, para a loja não depender de suporte a cada dúvida.</li>
+    </ul>
+   </article>
+   <article class="kc-front k-glass-d">
+    <span class="kc-mono">FRENTE 4 · O CONTEÚDO</span>
+    <h3>Redes sociais</h3>
+    <ul>
+     <li><b>Estratégia orgânica</b> para levar público à loja, à TikTok Shop e à Shopee.</li>
+     <li><b>Frequência definida:</b> vídeos diários no TikTok, três posts por semana no Instagram e stories.</li>
+     <li><b>Roteiros simples</b> de vídeo e foto, pensados para a marca gravar sozinha.</li>
+     <li><b>Posicionamento:</b> conteúdo que vende o valor da marca e a moda do dia a dia, da academia ao culto, sem depender de desconto.</li>
+    </ul>
+   </article>
+  </div>
  </section>
 
  <section class="kc-sec" aria-labelledby="celular" style="padding-top:24px">
