@@ -218,8 +218,6 @@ html{scroll-padding-top:var(--k-head,120px)}
 <body>
 <a class="k-skip" href="#conteudo">Pular para o conteúdo</a>
 <div style="width: 100%; background: #2B0713; color: #F2E6DC; font-family: 'Manrope', system-ui, sans-serif">
-
-  <!-- 01 HEADER -->
   <header id="k-header" style="background: #2B0713; color: #F2E6DC">
     <div id="k-topbar" style="border-bottom: 1px solid rgba(242,230,220,0.12)">
       <div style="max-width: 1280px; margin: 0 auto; padding: 10px 32px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.08em; color: #EEDDEB">
@@ -242,6 +240,8 @@ html{scroll-padding-top:var(--k-head,120px)}
         <a class="k-nav" href="/#contato"><span>07</span>Contato</a>
         <a class="k-btn k-gold" href="/#contato" style="min-height: 46px; padding: 10px 16px; margin-left: 6px">Vamos conversar<svg viewBox="0 0 24 24" aria-hidden="true" style="width: 18px; height: 18px; display: block"><path d="M3 12 H18 M12 5 L19 12 L12 19" fill="none" stroke="currentColor" stroke-width="2.4"></path></svg></a>
       </nav>
+    </div>
+  </header>
   <main id="conteudo" style="background:#2B0713;color:#F2E6DC">
 <div class="kc-wrap" style="padding-top:72px;padding-bottom:110px;display:flex;flex-direction:column;gap:40px">
   <nav class="kc-crumb" aria-label="Você está em"><a href="/">INÍCIO</a> / CASES</nav>
@@ -250,7 +250,7 @@ html{scroll-padding-top:var(--k-head,120px)}
     <h1 class="kc-h1">Projetos que saíram da nossa <em style="font-weight:600;color:#E6BA05">garagem.</em></h1>
     <p class="kc-lead">Lojas, catálogos e sites que a Kairós criou ou reformulou, cada um pensado para o jeito que o cliente vende.</p>
   </div>
-  <div class="kc-tabs" role="group" aria-label="Filtrar cases por tipo"><button class="kc-tab" type="button" data-cat="todos" aria-pressed="true">Todos<b>4</b></button><button class="kc-tab" type="button" data-cat="ecommerce" aria-pressed="false">E-commerce<b>1</b></button><button class="kc-tab" type="button" data-cat="catalogo" aria-pressed="false">Catálogo Digital<b>1</b></button><button class="kc-tab" type="button" data-cat="institucionais" aria-pressed="false">Institucionais<b>2</b></button></div>
+  <div class="kc-tabs" role="group" aria-label="Filtrar cases por tipo"><button class="kc-tab" type="button" data-cat="todos" aria-pressed="true">Ver todos<b>4</b></button><button class="kc-tab" type="button" data-cat="ecommerce" aria-pressed="false">E-commerce<b>1</b></button><button class="kc-tab" type="button" data-cat="catalogo" aria-pressed="false">Catálogo Digital<b>1</b></button><button class="kc-tab" type="button" data-cat="institucionais" aria-pressed="false">Institucionais<b>2</b></button></div>
   <section class="kc-group" id="ecommerce" data-cat="ecommerce" aria-labelledby="g-ecommerce">
 <div class="kc-ghead"><h2 class="kc-h2" id="g-ecommerce">E-commerce</h2><p>Lojas virtuais completas, com plataforma, integrações e canais de venda.</p></div>
 <div class="k-cases"><article class="k-case k-glass-d k-lift k-reveal"><div class="k-case-shots"><div class="k-browser"><div class="k-browser-bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="/cases/crby-desktop.jpg" alt="Loja CR.BY Caroline Rodrigues no computador" width="800" height="425" loading="lazy"></div><div class="k-phone"><img src="/cases/crby-mobile.jpg" alt="Loja CR.BY Caroline Rodrigues no celular" width="450" height="798" loading="lazy"></div></div>
@@ -281,10 +281,6 @@ html{scroll-padding-top:var(--k-head,120px)}
   <a class="k-btn k-gold" href="/#contato">Vamos conversar<svg viewBox="0 0 24 24" aria-hidden="true" style="width:18px;height:18px;display:block"><path d="M3 12 H18 M12 5 L19 12 L12 19" fill="none" stroke="currentColor" stroke-width="2.4"></path></svg></a>
 </div></section>
   </main>
-
-  </main>
-
-  <!-- 10 FOOTER -->
   <footer style="background: #12301C; color: #F2E6DC; font-family: 'Chakra Petch', sans-serif">
     <div style="max-width: 1280px; margin: 0 auto; padding: 80px 32px 40px; display: flex; flex-direction: column; gap: 56px">
       <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; border-bottom: 1px solid rgba(242,230,220,0.18); padding-bottom: 40px">
@@ -304,6 +300,10 @@ html{scroll-padding-top:var(--k-head,120px)}
       <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13px; color: #EEDDEB; border-top: 1px solid rgba(242,230,220,0.18); padding-top: 24px">
         <span>© 2026 Kairós Digital. Todos os direitos reservados.</span>
         <span>CNPJ 37.263.312/0001-06</span>
+      </div>
+    </div>
+    <svg viewBox="0 0 1440 40" preserveAspectRatio="none" aria-hidden="true" style="width: 100%; height: 40px; display: block"><rect width="1440" height="40" fill="#2B0713"></rect><polygon points="0,40 40,0 120,0 80,40" fill="#A86FA6" fill-opacity="0.55"></polygon><polygon points="110,40 150,0 170,0 130,40" fill="#E6BA05"></polygon><polygon points="190,40 230,0 260,0 220,40" fill="#1C4A2B"></polygon><polygon points="1240,40 1280,0 1330,0 1290,40" fill="#A86FA6" fill-opacity="0.7"></polygon><polygon points="1320,40 1360,0 1440,0 1440,40" fill="#E6BA05"></polygon><polygon points="1200,40 1240,0 1252,0 1212,40" fill="#1C4A2B"></polygon></svg>
+  </footer>
 </div>
 <script>
 (function(){
